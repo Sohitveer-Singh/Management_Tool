@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/sohit/Library/Application Support/Herd/bin/php85",
+            "args": [
+                "/Users/sohit/Desktop/Laravel/dm-management/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
